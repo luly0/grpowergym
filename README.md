@@ -1,2 +1,2 @@
 # grpowergym
-Demo of a sito to the brazillian gym "GR Power"
+Demo of a site to the brazillian gym "GR Power"
